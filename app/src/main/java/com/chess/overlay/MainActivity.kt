@@ -1,6 +1,11 @@
 package com.chess.overlay
-import android.content.Intent; android.net.Uri; android.os.Bundle; android.provider.Settings
-import android.widget.Button; android.widget.TextView; androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.provider.Settings
+import android.widget.Button
+import android.widget.TextView
+import androidx.appcompat.app.AppCompatActivity
 import org.json.JSONObject
 import java.io.File
 class MainActivity : AppCompatActivity() {

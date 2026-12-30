@@ -1,7 +1,14 @@
 package com.chess.overlay
-import android.app.Service; android.content.Intent; android.graphics.PixelFormat
-import android.os.Handler; android.os.IBinder; android.os.Looper; android.view.*
-import android.widget.Button; android.widget.TextView; org.json.JSONObject
+import android.app.Service
+import android.content.Intent
+import android.graphics.PixelFormat
+import android.os.Handler
+import android.os.IBinder
+import android.os.Looper
+import android.view.*
+import android.widget.Button
+import android.widget.TextView
+import org.json.JSONObject
 import java.io.File
 class OverlayService : Service() {
     private lateinit var wm: WindowManager; private var bubbleView: View? = null
