@@ -1,7 +1,8 @@
 package com.chess.overlay
 import android.app.Service; android.content.Intent; android.graphics.PixelFormat
 import android.os.Handler; android.os.IBinder; android.os.Looper; android.view.*
-import android.widget.Button; android.widget.TextView; org.json.JSONObject; import java.io.File
+import android.widget.Button; android.widget.TextView; org.json.JSONObject
+import java.io.File
 class OverlayService : Service() {
     private lateinit var wm: WindowManager; private var bubbleView: View? = null
     private val handler = Handler(Looper.getMainLooper()); private var side = "White"

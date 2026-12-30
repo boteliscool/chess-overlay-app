@@ -1,7 +1,8 @@
 package com.chess.overlay
 import android.content.Intent; android.net.Uri; android.os.Bundle; android.provider.Settings
 import android.widget.Button; android.widget.TextView; androidx.appcompat.app.AppCompatActivity
-import org.json.JSONObject; import java.io.File
+import org.json.JSONObject
+import java.io.File
 class MainActivity : AppCompatActivity() {
     private val overlayFile = File("/storage/emulated/0/chess_overlay.json")
     private val engineFile = File("/storage/emulated/0/chess_engine.json")
