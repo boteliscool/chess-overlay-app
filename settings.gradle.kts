@@ -5,5 +5,14 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = "ChessOverlay"
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "chess-overlay-app"
 include(":app")
