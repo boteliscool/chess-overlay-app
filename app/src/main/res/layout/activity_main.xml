@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center" android:orientation="vertical" android:padding="24dp">
+    <Button android:id="@+id/btnSideToggle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Side: WHITE (Tap for Black)" />
+    <TextView android:id="@+id/tvBestMove" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="No move yet" android:textSize="18sp" />
+    <Button android:id="@+id/btnStartOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Start Overlay" />
+    <Button android:id="@+id/btnStopOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Stop Overlay" />
+</LinearLayout>
